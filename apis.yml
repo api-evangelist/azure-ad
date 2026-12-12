@@ -33,7 +33,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-12-04'
+  generated: '2026-12-07'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/azure-ad.png
 tags:
@@ -237,6 +237,9 @@ common:
     description: Federate Azure AD with AWS IAM Identity Center for cross-cloud SSO.
 - type: DataProcessing
   url: privacy/azure-ad-privacy-policy.yml
+- type: AgentSkills
+  url: https://github.com/azuread/ms-eeid-agent-toolkit
+  name: Agent Skills
 apis:
 - aid: azure-ad:azure-ad-b2c-api
   name: Azure AD B2C API
@@ -3229,7 +3232,8 @@ apis:
     The applications.application.Actions API from Microsoft Entra ID (formerly Azure AD), for applications.application.actions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.application.Actions
   properties:
   - type: OpenAPI
@@ -3319,7 +3323,8 @@ apis:
     The applications.application.Functions API from Microsoft Entra ID (formerly Azure AD), for applications.application.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.application.Functions
   properties:
   - type: OpenAPI
@@ -3376,7 +3381,8 @@ apis:
     The applications.appManagementPolicy API from Microsoft Entra ID (formerly Azure AD), for applications.appmanagementpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.appManagementPolicy
   properties:
   - type: OpenAPI
@@ -3405,7 +3411,8 @@ apis:
     The applications.directoryObject API from Microsoft Entra ID (formerly Azure AD), for applications.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.directoryObject
   properties:
   - type: OpenAPI
@@ -3565,7 +3572,8 @@ apis:
     The applications.extensionProperty API from Microsoft Entra ID (formerly Azure AD), for applications.extensionproperty.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.extensionProperty
   properties:
   - type: OpenAPI
@@ -3595,7 +3603,8 @@ apis:
     applications.federatedidentitycredential.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.federatedIdentityCredential
   properties:
   - type: OpenAPI
@@ -3622,7 +3631,8 @@ apis:
     The applications.homeRealmDiscoveryPolicy API from Microsoft Entra ID (formerly Azure AD), for applications.homerealmdiscoverypolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.homeRealmDiscoveryPolicy
   properties:
   - type: OpenAPI
@@ -3689,7 +3699,8 @@ apis:
     The applications.tokenIssuancePolicy API from Microsoft Entra ID (formerly Azure AD), for applications.tokenissuancepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.tokenIssuancePolicy
   properties:
   - type: OpenAPI
@@ -3718,7 +3729,8 @@ apis:
     The applications.tokenLifetimePolicy API from Microsoft Entra ID (formerly Azure AD), for applications.tokenlifetimepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - applications.tokenLifetimePolicy
   properties:
   - type: OpenAPI
@@ -3747,7 +3759,8 @@ apis:
     The directory.administrativeUnit API from Microsoft Entra ID (formerly Azure AD), for directory.administrativeunit.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.administrativeUnit
   properties:
   - type: OpenAPI
@@ -3915,7 +3928,8 @@ apis:
     The directory.attributeSet API from Microsoft Entra ID (formerly Azure AD), for directory.attributeset.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.attributeSet
   properties:
   - type: OpenAPI
@@ -3942,7 +3956,8 @@ apis:
     The directory.companySubscription API from Microsoft Entra ID (formerly Azure AD), for directory.companysubscription.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.companySubscription
   properties:
   - type: OpenAPI
@@ -3971,7 +3986,8 @@ apis:
     directory.customsecurityattributedefinition.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.customSecurityAttributeDefinition
   properties:
   - type: OpenAPI
@@ -4000,7 +4016,8 @@ apis:
     The directory.deviceLocalCredentialInfo API from Microsoft Entra ID (formerly Azure AD), for directory.devicelocalcredentialinfo.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.deviceLocalCredentialInfo
   properties:
   - type: OpenAPI
@@ -4096,7 +4113,8 @@ apis:
     The directory.directoryObject API from Microsoft Entra ID (formerly Azure AD), for directory.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.directoryObject
   properties:
   - type: OpenAPI
@@ -4262,7 +4280,8 @@ apis:
     The directory.identityProviderBase API from Microsoft Entra ID (formerly Azure AD), for directory.identityproviderbase.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.identityProviderBase
   properties:
   - type: OpenAPI
@@ -4291,7 +4310,8 @@ apis:
     for directory.onpremisesdirectorysynchronization.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.onPremisesDirectorySynchronization
   properties:
   - type: OpenAPI
@@ -4318,7 +4338,8 @@ apis:
     The directory.publicKeyInfrastructureRoot API from Microsoft Entra ID (formerly Azure AD), for directory.publickeyinfrastructureroot.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.publicKeyInfrastructureRoot
   properties:
   - type: OpenAPI
@@ -4351,7 +4372,8 @@ apis:
     The directory.recovery API from Microsoft Entra ID (formerly Azure AD), for directory.recovery.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.recovery
   properties:
   - type: OpenAPI
@@ -4388,7 +4410,8 @@ apis:
     The directory.remoteTenantGroup API from Microsoft Entra ID (formerly Azure AD), for directory.remotetenantgroup.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directory.remoteTenantGroup
   properties:
   - type: OpenAPI
@@ -4418,7 +4441,8 @@ apis:
     directoryobjects.directoryobject.actions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryObjects.directoryObject.Actions
   properties:
   - type: OpenAPI
@@ -4447,7 +4471,8 @@ apis:
     The directoryObjects.directoryObject API from Microsoft Entra ID (formerly Azure AD), for directoryobjects.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryObjects.directoryObject
   properties:
   - type: OpenAPI
@@ -4475,7 +4500,8 @@ apis:
     directoryobjects.directoryobject.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryObjects.directoryObject.Functions
   properties:
   - type: OpenAPI
@@ -4502,7 +4528,8 @@ apis:
     The directoryRoles.directoryObject API from Microsoft Entra ID (formerly Azure AD), for directoryroles.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoles.directoryObject
   properties:
   - type: OpenAPI
@@ -4668,7 +4695,8 @@ apis:
     The directoryRoles.directoryRole.Actions API from Microsoft Entra ID (formerly Azure AD), for directoryroles.directoryrole.actions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoles.directoryRole.Actions
   properties:
   - type: OpenAPI
@@ -4697,7 +4725,8 @@ apis:
     The directoryRoles.directoryRole API from Microsoft Entra ID (formerly Azure AD), for directoryroles.directoryrole.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoles.directoryRole
   properties:
   - type: OpenAPI
@@ -4728,7 +4757,8 @@ apis:
     The directoryRoles.directoryRole.Functions API from Microsoft Entra ID (formerly Azure AD), for directoryroles.directoryrole.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoles.directoryRole.Functions
   properties:
   - type: OpenAPI
@@ -4759,7 +4789,8 @@ apis:
     The directoryRoles.scopedRoleMembership API from Microsoft Entra ID (formerly Azure AD), for directoryroles.scopedrolemembership.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoles.scopedRoleMembership
   properties:
   - type: OpenAPI
@@ -4788,7 +4819,8 @@ apis:
     AD), for directoryroletemplates.directoryroletemplate.actions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoleTemplates.directoryRoleTemplate.Actions
   properties:
   - type: OpenAPI
@@ -4819,7 +4851,8 @@ apis:
     for directoryroletemplates.directoryroletemplate.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoleTemplates.directoryRoleTemplate
   properties:
   - type: OpenAPI
@@ -4851,7 +4884,8 @@ apis:
     AD), for directoryroletemplates.directoryroletemplate.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - directoryRoleTemplates.directoryRoleTemplate.Functions
   properties:
   - type: OpenAPI
@@ -4878,7 +4912,8 @@ apis:
     The groups.appRoleAssignment API from Microsoft Entra ID (formerly Azure AD), for groups.approleassignment.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.appRoleAssignment
   properties:
   - type: OpenAPI
@@ -4948,7 +4983,8 @@ apis:
     The groups.conversationThread API from Microsoft Entra ID (formerly Azure AD), for groups.conversationthread.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.conversationThread
   properties:
   - type: OpenAPI
@@ -4987,7 +5023,8 @@ apis:
     The groups.directoryObject API from Microsoft Entra ID (formerly Azure AD), for groups.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.directoryObject
   properties:
   - type: OpenAPI
@@ -5182,7 +5219,8 @@ apis:
     The groups.group.Actions API from Microsoft Entra ID (formerly Azure AD), for groups.group.actions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.group.Actions
   properties:
   - type: OpenAPI
@@ -5423,7 +5461,8 @@ apis:
     The groups.group.Functions API from Microsoft Entra ID (formerly Azure AD), for groups.group.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.group.Functions
   properties:
   - type: OpenAPI
@@ -5543,7 +5582,8 @@ apis:
     The groups.groupLifecyclePolicy API from Microsoft Entra ID (formerly Azure AD), for groups.grouplifecyclepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.groupLifecyclePolicy
   properties:
   - type: OpenAPI
@@ -5570,7 +5610,8 @@ apis:
     The groups.groupSetting API from Microsoft Entra ID (formerly Azure AD), for groups.groupsetting.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.groupSetting
   properties:
   - type: OpenAPI
@@ -5597,7 +5638,8 @@ apis:
     The groups.onPremisesSyncBehavior API from Microsoft Entra ID (formerly Azure AD), for groups.onpremisessyncbehavior.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.onPremisesSyncBehavior
   properties:
   - type: OpenAPI
@@ -5624,7 +5666,8 @@ apis:
     The groups.profilePhoto API from Microsoft Entra ID (formerly Azure AD), for groups.profilephoto.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.profilePhoto
   properties:
   - type: OpenAPI
@@ -5651,7 +5694,8 @@ apis:
     The groups.resourceSpecificPermissionGrant API from Microsoft Entra ID (formerly Azure AD), for groups.resourcespecificpermissiongrant.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - groups.resourceSpecificPermissionGrant
   properties:
   - type: OpenAPI
@@ -5680,7 +5724,8 @@ apis:
     The identity.authenticationEventListener API from Microsoft Entra ID (formerly Azure AD), for identity.authenticationeventlistener.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.authenticationEventListener
   properties:
   - type: OpenAPI
@@ -5711,7 +5756,8 @@ apis:
     The identity.authenticationEventsFlow API from Microsoft Entra ID (formerly Azure AD), for identity.authenticationeventsflow.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.authenticationEventsFlow
   properties:
   - type: OpenAPI
@@ -5755,7 +5801,8 @@ apis:
     The identity.b2xIdentityUserFlow API from Microsoft Entra ID (formerly Azure AD), for identity.b2xidentityuserflow.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.b2xIdentityUserFlow
   properties:
   - type: OpenAPI
@@ -5794,7 +5841,8 @@ apis:
     The identity.conditionalAccessRoot API from Microsoft Entra ID (formerly Azure AD), for identity.conditionalaccessroot.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.conditionalAccessRoot
   properties:
   - type: OpenAPI
@@ -5838,7 +5886,8 @@ apis:
     The identity.customAuthenticationExtension API from Microsoft Entra ID (formerly Azure AD), for identity.customauthenticationextension.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.customAuthenticationExtension
   properties:
   - type: OpenAPI
@@ -5872,7 +5921,8 @@ apis:
     The identity.identityApiConnector API from Microsoft Entra ID (formerly Azure AD), for identity.identityapiconnector.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.identityApiConnector
   properties:
   - type: OpenAPI
@@ -5899,7 +5949,8 @@ apis:
     The identity.identityProviderBase API from Microsoft Entra ID (formerly Azure AD), for identity.identityproviderbase.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.identityProviderBase
   properties:
   - type: OpenAPI
@@ -5926,7 +5977,8 @@ apis:
     The identity.identityUserFlowAttribute API from Microsoft Entra ID (formerly Azure AD), for identity.identityuserflowattribute.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.identityUserFlowAttribute
   properties:
   - type: OpenAPI
@@ -5953,7 +6005,8 @@ apis:
     The identity.identityVerifiedIdRoot API from Microsoft Entra ID (formerly Azure AD), for identity.identityverifiedidroot.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.identityVerifiedIdRoot
   properties:
   - type: OpenAPI
@@ -5982,7 +6035,8 @@ apis:
     The identity.riskPreventionContainer API from Microsoft Entra ID (formerly Azure AD), for identity.riskpreventioncontainer.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - identity.riskPreventionContainer
   properties:
   - type: OpenAPI
@@ -6018,7 +6072,8 @@ apis:
     for oauth2permissiongrants.oauth2permissiongrant.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - oauth2PermissionGrants.oAuth2PermissionGrant
   properties:
   - type: OpenAPI
@@ -6048,7 +6103,8 @@ apis:
     AD), for oauth2permissiongrants.oauth2permissiongrant.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - oauth2PermissionGrants.oAuth2PermissionGrant.Functions
   properties:
   - type: OpenAPI
@@ -6075,7 +6131,8 @@ apis:
     The policies.activityBasedTimeoutPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.activitybasedtimeoutpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.activityBasedTimeoutPolicy
   properties:
   - type: OpenAPI
@@ -6104,7 +6161,8 @@ apis:
     The policies.adminConsentRequestPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.adminconsentrequestpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.adminConsentRequestPolicy
   properties:
   - type: OpenAPI
@@ -6131,7 +6189,8 @@ apis:
     The policies.appManagementPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.appmanagementpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.appManagementPolicy
   properties:
   - type: OpenAPI
@@ -6160,7 +6219,8 @@ apis:
     The policies.authenticationFlowsPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.authenticationflowspolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.authenticationFlowsPolicy
   properties:
   - type: OpenAPI
@@ -6187,7 +6247,8 @@ apis:
     The policies.authenticationMethodsPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.authenticationmethodspolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.authenticationMethodsPolicy
   properties:
   - type: OpenAPI
@@ -6216,7 +6277,8 @@ apis:
     The policies.authenticationStrengthPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.authenticationstrengthpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.authenticationStrengthPolicy
   properties:
   - type: OpenAPI
@@ -6254,7 +6316,8 @@ apis:
     The policies.authorizationPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.authorizationpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.authorizationPolicy
   properties:
   - type: OpenAPI
@@ -6283,7 +6346,8 @@ apis:
     The policies.claimsMappingPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.claimsmappingpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.claimsMappingPolicy
   properties:
   - type: OpenAPI
@@ -6312,7 +6376,8 @@ apis:
     The policies.conditionalAccessPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.conditionalaccesspolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.conditionalAccessPolicy
   properties:
   - type: OpenAPI
@@ -6346,7 +6411,8 @@ apis:
     The policies.crossTenantAccessPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.crosstenantaccesspolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.crossTenantAccessPolicy
   properties:
   - type: OpenAPI
@@ -6389,7 +6455,8 @@ apis:
     The policies.deviceRegistrationPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.deviceregistrationpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.deviceRegistrationPolicy
   properties:
   - type: OpenAPI
@@ -6416,7 +6483,8 @@ apis:
     The policies.featureRolloutPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.featurerolloutpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.featureRolloutPolicy
   properties:
   - type: OpenAPI
@@ -6445,7 +6513,8 @@ apis:
     The policies.federatedTokenValidationPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.federatedtokenvalidationpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.federatedTokenValidationPolicy
   properties:
   - type: OpenAPI
@@ -6474,7 +6543,8 @@ apis:
     The policies.homeRealmDiscoveryPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.homerealmdiscoverypolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.homeRealmDiscoveryPolicy
   properties:
   - type: OpenAPI
@@ -6505,7 +6575,8 @@ apis:
     AD), for policies.identitysecuritydefaultsenforcementpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.identitySecurityDefaultsEnforcementPolicy
   properties:
   - type: OpenAPI
@@ -6535,7 +6606,8 @@ apis:
     The policies.ownerlessGroupPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.ownerlessgrouppolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.ownerlessGroupPolicy
   properties:
   - type: OpenAPI
@@ -6562,7 +6634,8 @@ apis:
     The policies.permissionGrantPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.permissiongrantpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.permissionGrantPolicy
   properties:
   - type: OpenAPI
@@ -6593,7 +6666,8 @@ apis:
     The policies.policyRoot API from Microsoft Entra ID (formerly Azure AD), for policies.policyroot.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.policyRoot
   properties:
   - type: OpenAPI
@@ -6693,7 +6767,8 @@ apis:
     The policies.tenantAppManagementPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.tenantappmanagementpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.tenantAppManagementPolicy
   properties:
   - type: OpenAPI
@@ -6722,7 +6797,8 @@ apis:
     The policies.tokenIssuancePolicy API from Microsoft Entra ID (formerly Azure AD), for policies.tokenissuancepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.tokenIssuancePolicy
   properties:
   - type: OpenAPI
@@ -6751,7 +6827,8 @@ apis:
     The policies.tokenLifetimePolicy API from Microsoft Entra ID (formerly Azure AD), for policies.tokenlifetimepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.tokenLifetimePolicy
   properties:
   - type: OpenAPI
@@ -6780,7 +6857,8 @@ apis:
     The policies.unifiedRoleManagementPolicy API from Microsoft Entra ID (formerly Azure AD), for policies.unifiedrolemanagementpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.unifiedRoleManagementPolicy
   properties:
   - type: OpenAPI
@@ -6813,7 +6891,8 @@ apis:
     for policies.unifiedrolemanagementpolicyassignment.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - policies.unifiedRoleManagementPolicyAssignment
   properties:
   - type: OpenAPI
@@ -6847,7 +6926,8 @@ apis:
     The roleManagement.rbacApplication API from Microsoft Entra ID (formerly Azure AD), for rolemanagement.rbacapplication.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - roleManagement.rbacApplication
   properties:
   - type: OpenAPI
@@ -6889,7 +6969,8 @@ apis:
     The servicePrincipals.appManagementPolicy API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.appmanagementpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.appManagementPolicy
   properties:
   - type: OpenAPI
@@ -6918,7 +6999,8 @@ apis:
     The servicePrincipals.appRoleAssignment API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.approleassignment.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.appRoleAssignment
   properties:
   - type: OpenAPI
@@ -6947,7 +7029,8 @@ apis:
     The servicePrincipals.claimsMappingPolicy API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.claimsmappingpolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.claimsMappingPolicy
   properties:
   - type: OpenAPI
@@ -6978,7 +7061,8 @@ apis:
     AD), for serviceprincipals.delegatedpermissionclassification.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.delegatedPermissionClassification
   properties:
   - type: OpenAPI
@@ -7005,7 +7089,8 @@ apis:
     The servicePrincipals.directoryObject API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.directoryObject
   properties:
   - type: OpenAPI
@@ -7173,7 +7258,8 @@ apis:
     The servicePrincipals.endpoint API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.endpoint.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.endpoint
   properties:
   - type: OpenAPI
@@ -7204,7 +7290,8 @@ apis:
     for serviceprincipals.federatedidentitycredential.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.federatedIdentityCredential
   properties:
   - type: OpenAPI
@@ -7233,7 +7320,8 @@ apis:
     serviceprincipals.homerealmdiscoverypolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.homeRealmDiscoveryPolicy
   properties:
   - type: OpenAPI
@@ -7262,7 +7350,8 @@ apis:
     The servicePrincipals.oAuth2PermissionGrant API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.oauth2permissiongrant.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.oAuth2PermissionGrant
   properties:
   - type: OpenAPI
@@ -7291,7 +7380,8 @@ apis:
     AD), for serviceprincipals.remotedesktopsecurityconfiguration.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.remoteDesktopSecurityConfiguration
   properties:
   - type: OpenAPI
@@ -7323,7 +7413,8 @@ apis:
     serviceprincipals.serviceprincipal.actions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.servicePrincipal.Actions
   properties:
   - type: OpenAPI
@@ -7358,7 +7449,8 @@ apis:
     The servicePrincipals.servicePrincipal API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.serviceprincipal.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.servicePrincipal
   properties:
   - type: OpenAPI
@@ -7431,7 +7523,8 @@ apis:
     for serviceprincipals.serviceprincipal.functions.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.servicePrincipal.Functions
   properties:
   - type: OpenAPI
@@ -7502,7 +7595,8 @@ apis:
     The servicePrincipals.synchronization API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.synchronization.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.synchronization
   properties:
   - type: OpenAPI
@@ -7539,7 +7633,8 @@ apis:
     The servicePrincipals.tokenIssuancePolicy API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.tokenissuancepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.tokenIssuancePolicy
   properties:
   - type: OpenAPI
@@ -7568,7 +7663,8 @@ apis:
     The servicePrincipals.tokenLifetimePolicy API from Microsoft Entra ID (formerly Azure AD), for serviceprincipals.tokenlifetimepolicy.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - servicePrincipals.tokenLifetimePolicy
   properties:
   - type: OpenAPI
@@ -7597,7 +7693,8 @@ apis:
     The users.agreementAcceptance API from Microsoft Entra ID (formerly Azure AD), for users.agreementacceptance.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - users.agreementAcceptance
   properties:
   - type: OpenAPI
@@ -7624,7 +7721,8 @@ apis:
     The users.appRoleAssignment API from Microsoft Entra ID (formerly Azure AD), for users.approleassignment.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - users.appRoleAssignment
   properties:
   - type: OpenAPI
@@ -7695,7 +7793,8 @@ apis:
     The users.directoryObject API from Microsoft Entra ID (formerly Azure AD), for users.directoryobject.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.directoryObject
   properties:
   - type: OpenAPI
@@ -7866,6 +7965,8 @@ apis:
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
   tags:
+  - Users-Extension
+  tags_raw:
   - Users extension
   properties:
   - type: OpenAPI
@@ -7892,7 +7993,8 @@ apis:
     The users.itemInsights API from Microsoft Entra ID (formerly Azure AD), for users.iteminsights.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.itemInsights
   properties:
   - type: OpenAPI
@@ -7925,7 +8027,8 @@ apis:
     The users.licenseDetails API from Microsoft Entra ID (formerly Azure AD), for users.licensedetails.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.licenseDetails
   properties:
   - type: OpenAPI
@@ -7954,7 +8057,8 @@ apis:
     The users.mailboxSettings API from Microsoft Entra ID (formerly Azure AD), for users.mailboxsettings.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.mailboxSettings
   properties:
   - type: OpenAPI
@@ -7981,7 +8085,8 @@ apis:
     The users.oAuth2PermissionGrant API from Microsoft Entra ID (formerly Azure AD), for users.oauth2permissiongrant.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.oAuth2PermissionGrant
   properties:
   - type: OpenAPI
@@ -8008,7 +8113,8 @@ apis:
     The users.onPremisesSyncBehavior API from Microsoft Entra ID (formerly Azure AD), for users.onpremisessyncbehavior.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.onPremisesSyncBehavior
   properties:
   - type: OpenAPI
@@ -8035,7 +8141,8 @@ apis:
     The users.outlookUser API from Microsoft Entra ID (formerly Azure AD), for users.outlookuser.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.outlookUser
   properties:
   - type: OpenAPI
@@ -8068,7 +8175,8 @@ apis:
     The users.profilePhoto API from Microsoft Entra ID (formerly Azure AD), for users.profilephoto.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.profilePhoto
   properties:
   - type: OpenAPI
@@ -8095,7 +8203,8 @@ apis:
     The users.scopedRoleMembership API from Microsoft Entra ID (formerly Azure AD), for users.scopedrolemembership.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0/
-  tags:
+  tags: []
+  tags_raw:
   - users.scopedRoleMembership
   properties:
   - type: OpenAPI
@@ -8279,7 +8388,8 @@ apis:
     The users.userSettings API from Microsoft Entra ID (formerly Azure AD), for users.usersettings.
   humanURL: https://learn.microsoft.com/en-us/azure/active-directory-b2c/
   baseURL: https://graph.microsoft.com/v1.0
-  tags:
+  tags: []
+  tags_raw:
   - users.userSettings
   properties:
   - type: OpenAPI
